@@ -1,0 +1,15 @@
+"comparison","metric","value"
+"DESeq2_rounded_vs_edgeR_fractional","DEG_A",885
+"DESeq2_rounded_vs_edgeR_fractional","DEG_B",955
+"DESeq2_rounded_vs_edgeR_fractional","intersection",852
+"DESeq2_rounded_vs_edgeR_fractional","union",988
+"DESeq2_rounded_vs_edgeR_fractional","Jaccard",0.862348178137652
+"DESeq2_rounded_vs_edgeR_fractional","logFC_Pearson",0.994179565762684
+"DESeq2_rounded_vs_edgeR_fractional","shared_direction_agreement",1
+"edgeR_rounded_vs_edgeR_fractional","DEG_A",950
+"edgeR_rounded_vs_edgeR_fractional","DEG_B",955
+"edgeR_rounded_vs_edgeR_fractional","intersection",945
+"edgeR_rounded_vs_edgeR_fractional","union",960
+"edgeR_rounded_vs_edgeR_fractional","Jaccard",0.984375
+"edgeR_rounded_vs_edgeR_fractional","logFC_Pearson",0.999879779719237
+"edgeR_rounded_vs_edgeR_fractional","shared_direction_agreement",1

@@ -1,0 +1,15 @@
+"metric","value"
+"input_features",32223
+"retained_features",20916
+"main_samples",8
+"main_up",291
+"main_down",594
+"main_DEG",885
+"main_padj_NA",1
+"without_W1_up",310
+"without_W1_down",596
+"DEG_intersection",825
+"DEG_union",966
+"DEG_Jaccard",0.854037267080745
+"log2FC_Pearson",0.991096382410027
+"shared_DEG_direction_agreement",1
